@@ -13,7 +13,3 @@ GUI-приложение на Python (Tkinter) для планирования �
 ### Запуск
 ```bash
 python main.py
-```
-
-### Ссылка на проект
-https://github.com
